@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About us</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                // Get input values
+                var name = $("#Name").val().trim();
+                var email = $("#Email").val().trim();
+                var password = $("#password").val().trim();
+
+                // Only append if all fields are filled
+                if (name && email && password) {
+                    // Append a new row with data
+                    $("table").append(
+                        "<tr><td>" + name + "</td><td>" + email + "</td><td>" + password + "</td></tr>"
+                    );
+
+                    // Clear the input fields
+                    $("#Name").val('');
+                    $("#Email").val('');
+                    $("#password").val('');
+                } else {
+                    alert("Please fill in all fields.");
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <input type="text" id="Name" placeholder="Fullname">
+    <input type="text" id="Email" placeholder="Email">
+    <input type="text" id="password" placeholder="Password"><br><br>
+    <input type="button" id="btn" value="Submit">
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Password</th>
+        </tr>
+    </table>
+</body>
+</html>

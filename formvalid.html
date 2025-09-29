@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <script>
+        function validate(){    
+            var msg;             
+            if(document.myForm.userPass.value.length>5){  
+            msg="good";  
+            }  
+            else{  
+            msg="poor";  
+            }  
+            document.getElementById('mylocation').innerText=msg;  
+            }  
+
+        function matchpass(){  
+            var firstpassword=document.myForm.userPass.value;  
+            var secondpassword=document.myForm.confirmpassword.value;  
+            if(firstpassword==secondpassword)
+            {  
+            return true;  
+            }  
+            else
+            {  
+            alert("password must be same!");  
+            return false;  
+            }  
+            }  
+         function validateform()
+            {  
+            var name=document.myform.name.value;
+            if (name==null || name=="")
+            {  
+            alert("Name can't be blank");  
+            return false; 
+            }
+            }
+    </script>
+    <body>
+        <form name="myForm"  onsubmit="return matchpass()">
+            <h1>REGISTER</h1><br> 
+            <input type="text" id="name" name="FullName" placeholder="Full Name"><br><br>
+            <input type="text" id="num" name="phnno" placeholder="Phonenumber"><br><br>
+            <input type="text" id="email" name="email" placeholder="email"><br><br> 
+            <input type="text" id="password" name="userPass" placeholder="password" onkeyup="validate()">
+             Strength:<span id="mylocation">no strength</span>  <br><br>
+            <input type="text" id="password" name="confirmpassword" placeholder="confirm password"><br><br>
+            <input type="Submit" value="Submit" >
+        </form>    
+    </body>
+
+</html>

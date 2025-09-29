@@ -1,0 +1,18 @@
+img{
+    height: 300px;
+    width: 350px;
+}
+body{
+    background-image: url("https://themewagon.github.io/boto/img/hero-slider/4.jpg");
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    color: aliceblue;
+    font-size: 50px;
+}
+img:hover{
+    transform: scale(1.7);
+    transition-duration: .5s;
+
+}

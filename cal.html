@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>calculator</title>
+        </head>
+            <script>  
+            function Addition(){  
+                var number1=Number(document.getElementById("number1").value);  
+                var number2=Number (document.getElementById("number2").value);   
+                alert(number1+number2);  
+            }
+            function Substraction(){  
+                var number1=Number(document.getElementById("number1").value);  
+                var number2=Number(document.getElementById("number2").value);   
+                alert(number1-number2);
+            }
+            function Multiplication(){  
+                var number1=Number(document.getElementById("number1").value);  
+                var number2=Number(document.getElementById("number2").value);   
+                alert(number1*number2);
+            }
+            function Division(){  
+                var number1=Number(document.getElementById("number1").value);  
+                var number2=Number(document.getElementById("number2").value);   
+                alert(number1/number2);
+            }
+
+        </script>
+    <body>
+        <form>
+        <input type="text" id="number1" placeholder="enter a number"><br><br>
+        <input type="text" id="number2" placeholder="enter a number"><br><br>
+        <input type="button" value="Addition" onclick="Addition()">
+        <input type="button" value="Substraction" onclick="Substraction()">
+        <input type="button" value="Multiplication" onclick="Multiplication()">
+        <input type="button" value="Division" onclick="Division()">
+        </form>
+    </body>
+</html>
